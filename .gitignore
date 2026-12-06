@@ -112,3 +112,29 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# --- Редакторы кода (IDE) ---
+# Если используете VS Code или JetBrains Rider
+.vscode/
+.idea/
+
+# --- Системные файлы ОС ---
+# Windows
+Thumbs.db
+Desktop.ini
+# macOS
+.DS_Store
+._*
+
+# --- Временные файлы и бэкапы ---
+*.bak
+*.orig
+*.blend2
+*.blend2.meta
+~$*
+
+# --- Платные ассеты (ВАЖНО для публичного репозитория!) ---
+# Складывайте купленные/сторонние ассеты в отдельную папку,
+# чтобы не нарушать лицензию Unity Asset Store
+/[Aa]ssets/ThirdParty/
+/[Aa]ssets/ThirdParty.meta
